@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="stylesheet.css">
+</head>
+<body>
+<main>
+    <div id="parte_de_cima">
+        <div id="info">
+            <div>
+                <div id="player_name">
+                    <h5>Jogador:</h5>
+                    <input class="nomes" type="text">
+                </div>
+                <div id="character_name">
+                    <h5>Nome:</h5>
+                    <input class="nomes" type="text">
+                </div>
+            </div>
+            <div id="character_image">
+                <div id="portrait">
+                    <label id="edit_icon" for="image_input"><img src="imagens/edit_icon.png" alt=""></label>
+                    <input type="file" accept="image/*" id="image_input">
+                </div>
+            </div>
+        </div>
+
+        <div id="atributos">
+            <input class="atributos" id="for" type="text" value="1" readonly>
+            <input class="atributos" id="pre" type="text" value="1" readonly>
+            <input class="atributos" id="agi" type="text" value="1" readonly>
+            <input class="atributos" id="vig" type="text" value="1" readonly>
+            <input class="atributos" id="int" type="text" value="1" readonly>
+        </div>
+        <input type="checkbox" id="edit_atributos">
+        <label for="edit_atributos" class="editLabel"></label>
+        <div id="bandeija">
+            <ul id="resultado">
+            </ul>
+        </div>
+    </div>
+    <div id="divPericias">
+        <h1>Perícias</h1>
+        <input id="pesquisa" type="search" placeholder=" Pesquisar Perícia">
+        <div id="divLista">
+            <ul id="listaPericias">
+                <li class="pericias2" id="Acrobacia">
+                    <p>Acrobacia</p>
+                </li>
+                <li class="pericias" id="Adestramento">
+                    <p>Adestramento</p>
+                </li>
+                <li class="pericias2" id="Artes">
+                    <p>Artes</p>
+                </li>
+                <li class="pericias" id="Atletismo">
+                    <p>Atletismo</p>
+                </li>
+                <li class="pericias2" id="Atualidades">
+                    <p>Atualidades</p>
+                </li>
+                <li class="pericias" id="Ciências">
+                    <p>Ciências</p>
+                </li>
+                <li class="pericias2" id="Crime">
+                    <p>Crime</p>
+                </li>
+                <li class="pericias" id="Diplomacia">
+                    <p>Diplomacia</p>
+                </li>
+                <li class="pericias2" id="Enganação">
+                    <p>Enganação</p>
+                </li>
+                <li class="pericias" id="Fortitude">
+                    <p>Fortitude</p>
+                </li>
+                <li class="pericias2" id="Furtividade">
+                    <p>Furtividade</p>
+                </li>
+                <li class="pericias" id="Iniciativa">
+                    <p>Iniciativa</p>
+                </li>
+                <li class="pericias2" id="Intimidação">
+                    <p>Intimidação</p>
+                </li>
+                <li class="pericias" id="Intuição">
+                    <p>Intuição</p>
+                </li>
+                <li class="pericias2" id="Investigação">
+                    <p>Investigação</p>
+                </li>
+                <li class="pericias" id="Luta">
+                    <p>Luta</p>
+                </li>
+                <li class="pericias2" id="Medicina">
+                    <p>Medicina</p>
+                </li>
+                <li class="pericias" id="Ocultismo">
+                    <p>Ocultismo</p>
+                </li>
+                <li class="pericias2" id="Percepção">
+                    <p>Percepção</p>
+                </li>
+                <li class="pericias" id="Pilotagem">
+                    <p>Pilotagem</p>
+                </li>
+                <li class="pericias2" id="Pontaria">
+                    <p>Pontaria</p>
+                </li>
+                <li class="pericias" id="Profissão">
+                    <p>Profissão</p>
+                </li>
+                <li class="pericias2" id="Reflexos">
+                    <p>Reflexos</p>
+                </li>
+                <li class="pericias" id="Religião">
+                    <p>Religião</p>
+                </li>
+                <li class="pericias2" id="Sobrevivência">
+                    <p>Sobrevivência</p>
+                </li>
+                <li class="pericias" id="Tática">
+                    <p>Tática</p>
+                </li>
+                <li class="pericias2" id="Tecnologia">
+                    <p>Tecnologia</p>
+                </li>
+                <li class="pericias" id="Vontade">
+                    <p>Vontade</p>
+                </li>
+            </ul>
+            <hr>
+            <ul id="listaTreino">
+                <li class="treino2">
+                    <select id="nivelTreino">
+                        <option value="0">+0</option>
+                        <option value="5">+5</option>
+                        <option value="10">+10</option>
+                        <option value="15">+15</option>
+                    </select>
+                </li>
+                <li class="treino">
+                    <select id="nivelTreino">
+                        <option value="0">+0</option>
+                        <option value="5">+5</option>
+                        <option value="10">+10</option>
+                        <option value="15">+15</option>
+                    </select>
+                </li>
+                <li class="treino2">
+                    <select id="nivelTreino">
+                        <option value="0">+0</option>
+                        <option value="5">+5</option>
+                        <option value="10">+10</option>
+                        <option value="15">+15</option>
+                    </select>
+                </li>
+                <li class="treino">
+                    <select id="nivelTreino">
+                        <option value="0">+0</option>
+                        <option value="5">+5</option>
+                        <option value="10">+10</option>
+                        <option value="15">+15</option>
+                    </select>
+                </li>
+                <li class="treino2">
+                    <select id="nivelTreino">
+                        <option value="0">+0</option>
+                        <option value="5">+5</option>
+                        <option value="10">+10</option>
+                        <option value="15">+15</option>
+                    </select>
+                </li>
+                <li class="treino">
+                    <select id="nivelTreino">
+                        <option value="0">+0</option>
+                        <option value="5">+5</option>
+                        <option value="10">+10</option>
+                        <option value="15">+15</option>
+                    </select>
+                </li>
+                <li class="treino2">
+                    <select id="nivelTreino">
+                        <option value="0">+0</option>
+                        <option value="5">+5</option>
+                        <option value="10">+10</option>
+                        <option value="15">+15</option>
+                    </select>
+                </li>
+                <li class="treino">
+                    <select id="nivelTreino">
+                        <option value="0">+0</option>
+                        <option value="5">+5</option>
+                        <option value="10">+10</option>
+                        <option value="15">+15</option>
+                    </select>
+                </li>
+                <li class="treino2">
+                    <select id="nivelTreino">
+                        <option value="0">+0</option>
+                        <option value="5">+5</option>
+                        <option value="10">+10</option>
+                        <option value="15">+15</option>
+                    </select>
+                </li>
+                <li class="treino">
+                    <select id="nivelTreino">
+                        <option value="0">+0</option>
+                        <option value="5">+5</option>
+                        <option value="10">+10</option>
+                        <option value="15">+15</option>
+                    </select>
+                </li>
+                <li class="treino2">
+                    <select id="nivelTreino">
+                        <option value="0">+0</option>
+                        <option value="5">+5</option>
+                        <option value="10">+10</option>
+                        <option value="15">+15</option>
+                    </select>
+                </li>
+                <li class="treino">
+                    <select id="nivelTreino">
+                        <option value="0">+0</option>
+                        <option value="5">+5</option>
+                        <option value="10">+10</option>
+                        <option value="15">+15</option>
+                    </select>
+                </li>
+                <li class="treino2">
+                    <select id="nivelTreino">
+                        <option value="0">+0</option>
+                        <option value="5">+5</option>
+                        <option value="10">+10</option>
+                        <option value="15">+15</option>
+                    </select>
+                </li>
+                <li class="treino">
+                    <select id="nivelTreino">
+                        <option value="0">+0</option>
+                        <option value="5">+5</option>
+                        <option value="10">+10</option>
+                        <option value="15">+15</option>
+                    </select>
+                </li>
+                <li class="treino2">
+                    <select id="nivelTreino">
+                        <option value="0">+0</option>
+                        <option value="5">+5</option>
+                        <option value="10">+10</option>
+                        <option value="15">+15</option>
+                    </select>
+                </li>
+                <li class="treino">
+                    <select id="nivelTreino">
+                        <option value="0">+0</option>
+                        <option value="5">+5</option>
+                        <option value="10">+10</option>
+                        <option value="15">+15</option>
+                    </select>
+                </li>
+                <li class="treino2">
+                    <select id="nivelTreino">
+                        <option value="0">+0</option>
+                        <option value="5">+5</option>
+                        <option value="10">+10</option>
+                        <option value="15">+15</option>
+                    </select>
+                </li>
+                <li class="treino">
+                    <select id="nivelTreino">
+                        <option value="0">+0</option>
+                        <option value="5">+5</option>
+                        <option value="10">+10</option>
+                        <option value="15">+15</option>
+                    </select>
+                </li>
+                <li class="treino2">
+                    <select id="nivelTreino">
+                        <option value="0">+0</option>
+                        <option value="5">+5</option>
+                        <option value="10">+10</option>
+                        <option value="15">+15</option>
+                    </select>
+                </li>
+                <li class="treino">
+                    <select id="nivelTreino">
+                        <option value="0">+0</option>
+                        <option value="5">+5</option>
+                        <option value="10">+10</option>
+                        <option value="15">+15</option>
+                    </select>
+                </li>
+                <li class="treino2">
+                    <select id="nivelTreino">
+                        <option value="0">+0</option>
+                        <option value="5">+5</option>
+                        <option value="10">+10</option>
+                        <option value="15">+15</option>
+                    </select>
+                </li>
+                <li class="treino">
+                    <select id="nivelTreino">
+                        <option value="0">+0</option>
+                        <option value="5">+5</option>
+                        <option value="10">+10</option>
+                        <option value="15">+15</option>
+                    </select>
+                </li>
+                <li class="treino2">
+                    <select id="nivelTreino">
+                        <option value="0">+0</option>
+                        <option value="5">+5</option>
+                        <option value="10">+10</option>
+                        <option value="15">+15</option>
+                    </select>
+                </li>
+                <li class="treino">
+                    <select id="nivelTreino">
+                        <option value="0">+0</option>
+                        <option value="5">+5</option>
+                        <option value="10">+10</option>
+                        <option value="15">+15</option>
+                    </select>
+                </li>
+                <li class="treino2">
+                    <select id="nivelTreino">
+                        <option value="0">+0</option>
+                        <option value="5">+5</option>
+                        <option value="10">+10</option>
+                        <option value="15">+15</option>
+                    </select>
+                </li>
+                <li class="treino">
+                    <select id="nivelTreino">
+                        <option value="0">+0</option>
+                        <option value="5">+5</option>
+                        <option value="10">+10</option>
+                        <option value="15">+15</option>
+                    </select>
+                </li>
+                <li class="treino2">
+                    <select id="nivelTreino">
+                        <option value="0">+0</option>
+                        <option value="5">+5</option>
+                        <option value="10">+10</option>
+                        <option value="15">+15</option>
+                    </select>
+                </li>
+                <li class="treino">
+                    <select id="nivelTreino">
+                        <option value="0">+0</option>
+                        <option value="5">+5</option>
+                        <option value="10">+10</option>
+                        <option value="15">+15</option>
+                    </select>
+                </li>
+            </ul>
+        </div>
+    </div>
+</main>
+
+
+    <script>
+        //Foto
+        const imageInput = document.getElementById('image_input');
+        const foto = document.getElementById('portrait');
+
+        imageInput.addEventListener('change', function(event) {
+            const arquivo = event.target.files[0];
+
+            if (arquivo) {
+                const image_url = URL.createObjectURL(arquivo);
+                foto.style.backgroundImage = "url('" + image_url + "')";
+            } else {
+                foto.style.backgroundImage = "none";
+            }
+        });
+
+        //Travar/Destravar Atributos
+        const edit_atributos = document.getElementById("edit_atributos");
+        
+        edit_atributos.addEventListener('change', function(event) {
+            const atributos = document.querySelectorAll('.atributos');
+            atributos.forEach(input => {
+                input.readOnly = !event.target.checked;
+            });
+        });
+
+        const div_atributos = document.getElementById("atributos");
+
+        div_atributos.addEventListener('click', function(event) {
+            const atributoClicado = event.target.closest('.atributos');
+            
+            if (atributoClicado && !edit_atributos.checked) {
+                const valor = atributoClicado.value;
+                roll(valor);
+            }
+        });
+
+        
+        //Rolar Dado
+        const resultado = document.getElementById('resultado');
+        function roll(numero) {
+            document.getElementById('bandeija').style.opacity = '100%';
+            resultado.innerHTML = "";
+            for(let i = 0; i < numero; i++){
+                var max = 20;
+                const dado = Math.floor(Math.random() * max) + 1;
+                resultado.innerHTML = resultado.innerHTML + '<li class="dados" id="dado'+(i+1)+'" value='+i+'>' + dado + '</li>';
+            }
+            const dados = document.querySelectorAll('.dados');
+            const num = resultado.children.length;
+            let angulo = 200/num;
+            for(let i = 0; i < numero; i++){
+                let rolagem = document.getElementById('dado'+ i);
+                dados.forEach((rolagem) => {
+                    if(Number(rolagem.value) == i){
+                        rolagem.style.offsetDistance = (angulo*(i)-50) + 'px';
+                    }
+                    if(rolagem.innerHTML == 20){
+                        rolagem.style.color = '#ffffff';
+                        rolagem.style.backgroundColor = '#9e05c4';
+                    }else if(rolagem.innerHTML == 1){
+                        rolagem.style.color = '#000000';
+                        rolagem.style.backgroundColor = '#d30000';
+                    }
+                })
+            }
+            if(num == 1){
+                document.getElementById('dado1').style.offsetPath= 'none';
+            }
+        }
+    </script>
+</body>
+</html>

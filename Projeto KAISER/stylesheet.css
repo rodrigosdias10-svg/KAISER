@@ -1,0 +1,283 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+h5{
+    margin-left: 10px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI';
+    font-weight: lighter;
+    color: white;
+}
+body{
+    background-color: #23142e;
+    display: flex;
+}
+#info{
+    margin: 20px;
+}
+#character_image{
+    margin: 15px;
+    display: flex;
+    background-color: #000000;
+    height: 250px;
+    width: 250px;
+}
+#portrait{
+    background-image: url(imagens/img_placeholder.png);
+    display: flex;
+    height: 250px;
+    width: 250px;
+    justify-content: center;
+    align-items: center;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+#image_input{
+    height: 250px;
+    width: 250px;
+    display: none;
+}
+#edit_icon img{
+    opacity: 0;
+    height: 250px;
+    width: 250px;
+}
+#edit_icon img:hover{
+    opacity: 0.8;
+}
+.nomes{
+    color: #9e05c4;
+    font-size: 16pt;
+    margin-bottom: 15px;
+    margin-left: 20px;
+    background: none;
+    border-radius: 2px;
+    border: none;
+    border-bottom: solid 1px white;
+}
+#parte_de_cima{
+    display: flex;
+    width: 100%;
+}
+#atributos{
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-image: url(imagens/atributos.png);
+    width: 500px;
+    height: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.atributos{
+    overflow: visible;
+    text-align: center;
+    font-size: 20pt;
+    text-shadow: 0px 0px 10px #cc00ff,0px 0px 5px #cc00ff;
+    color: #d83eff;
+    background-color: #00000000;
+    border-color: #00000000;
+    position: relative;
+    width: 25px;
+    height: 30px;
+}
+.atributos:read-only{
+    cursor: pointer;
+    caret-color: #00000000;
+    outline: none;
+}
+#for{
+    transform: translatex(-61px) translateY(-43px);
+}
+#pre{
+    transform: translateX(-57px) translateY(95px);
+}
+#agi{
+    transform: translateX(-2px) translateY(-125px);
+}
+#vig{
+    transform: translateX(49px) translateY(96px);
+}
+#int{
+    transform: translateX(57px) translateY(-43px);
+}
+#edit_atributos{
+    visibility: hidden;
+}
+.editLabel{
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-image: url(imagens/rollMode.png);
+    transform: translateX(-120px) translateY(85px);
+    width: 80px;
+    height: 80px;
+}
+#edit_atributos:checked + .editLabel{
+    background-image: url(imagens/editMode.png);
+}
+#bandeija{
+    opacity: 0%;
+    display: flex;
+    justify-self: center;
+    align-self: center;
+    transition: 80ms;
+    background-image: url(imagens/energiaIcon.png);
+    background-size: contain;
+    border-radius: 50%;
+    transform:translateY(-150px);
+}
+#resultado{
+    border: solid 1px;
+    border-color: #9e05c4;
+    color: aliceblue;
+    width: 100px;
+    height: 100px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-content: center;
+    border-radius: 50%;
+}
+.dados{
+    display: flex;
+    offset-path: circle(31.8px at center);
+    offset-distance: 0px;
+    offset-rotate: 0deg;
+    animation: rolar 300ms linear;
+}
+@keyframes rolar{
+    from{
+        transform: translateY(-15px) rotate(400deg);
+        opacity: 0%;
+    }to{
+        transform: translateY(0px) rotate(0deg);
+        opacity: 100%;
+    }
+}
+li{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #9e05c4;
+    background-color: #e2e2e2;
+    width: 22px;
+    height: 22px;
+    mask-image: url(imagens/d20.png);
+    mask-size: contain;
+}
+
+
+
+
+
+
+#divPericias{
+    align-self: flex-end;
+    display: flex;
+    flex-direction: column;
+    margin: 50px;
+    background-color: #341649;
+    width: 440px;
+}
+#divLista{
+    display: flex;
+    margin: 20px;
+}
+#listaPericias{
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+}
+#listaTreino{
+    display: flex;
+    flex-direction: column;
+}
+.pericias{
+    display: flex;
+    align-items: flex-start;
+    flex-direction: column;
+    background: none;
+    mask: none;
+    width: auto;
+    display: flex;
+    height: 25px;
+}
+
+.pericias2{
+    display: flex;
+    align-items: flex-start;
+    flex-direction: column;
+    background: none;
+    background-color: #2c143d;
+    mask: none;
+    width: auto;
+    display: flex;
+    height: 25px;
+}
+.treino{
+    padding-left: 15px;
+    padding-right: 25px;
+    background: none;
+    mask: none;
+    width: auto;
+    height: 25px;
+}
+.treino2{
+    padding-left: 15px;
+    padding-right: 25px;
+    background: none;
+    background-color: #2c143d;
+    mask: none;
+    width: auto;
+    height: 25px;
+}
+select{
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    background: none;
+    border: none;
+    padding: 3px;
+    padding-left: 10px;
+    font-size: 16px;
+    color: #9e05c4;
+    height: 25px;
+}
+select:focus{
+    outline: none;
+}
+#pesquisa{
+    display: flex;
+    width: 400px;
+    height: 35px;
+    color: #9e05c4;
+    font-size: 16pt;
+    border: none;
+    border-bottom: solid 1px white;
+    margin-left: 20px;
+    margin-top: 10px;
+    background: linear-gradient(to top, #23142e, #341649);
+}
+#pesquisa::placeholder{
+    color: #9e05c4;
+    font-size: 10pt;
+    opacity: 80%;
+}
+#pesquisa:focus-visible{
+    outline: none;
+}
+h1{
+    color: white;
+    text-align: center;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI';
+    font-weight: lighter;
+}
+main{
+    display: flex;
+    width: 100%;
+    height: fit-content;
+}
+hr{
+}
